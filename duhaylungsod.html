@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Myself</title>
+    <link rel="stylesheet" href="duhay.css">
+</head>
+<body>
+    <h1>About Myself</h1>
+    <p>Name: Jhon Paul H. Duhaylungsod</p>
+    <p>Age: 18 years old</p>
+    <p>Student ID: 2026306794</p>
+    <p>Section: BSIT - 1B</p>
+    <p>Address: Purok 1, Bolibol Oroquieta City, Misamis Occidental</p>
+    <p>Course: Bachelor of Science in Information Technology</p>
+
+    <p>Hello viewers! Welcome to my page! My name is Jhon Paul H. Duhaylungsod, I am 18 years old, from Purok 1, Bolibol Oroquieta City, Misamis Occidental. I am currently studying at USTP Oroquieta Campus taking Bachelor of Science in Information Technology and hoping to graduate in this school with flying colors.</p>
+
+    <img src="4f47cf21-4465-4a10-89e1-a573a5e922dc.jpg"
+    alt="My Photo" width="500">
+    
+<h2>Assigned Situation Problem</h2>
+<p>A company records the salaries of 10 employees. Create a program that analyze the salaries and counts how many employees earn 15,000 or above.</p>
+
+<h2>C Source Code</h2>
+    <code>
+    #include &lt;stdio.h&gt;
+
+    int main() {
+    float salary[10], total = 0, average;
+    float highest, lowest;
+    int i, count = 0;
+
+    printf("=== Employee Salary Record ===\n");
+
+    // Input salaries
+    for (i = 0; i < 10; i++) {
+        printf("Enter salary of Employee %d: ", i + 1);
+        scanf("%f", &salary[i]);
+
+        total += salary[i];
+
+        if (i == 0) {
+            highest = salary[i];
+            lowest = salary[i];
+        } else {
+            if (salary[i] > highest)
+                highest = salary[i];
+
+            if (salary[i] < lowest)
+                lowest = salary[i];
+        }
+
+        if (salary[i] >= 15000)
+            count++;
+    }
+
+    average = total / 10;
+
+    printf("\n--- Employee Salaries ---\n");
+    for (i = 0; i < 10; i++) {
+        printf("Employee %d: %.2f\n", i + 1, salary[i]);
+    }
+
+    printf("\nTotal Salary: %.2f\n", total);
+    printf("Average Salary: %.2f\n", average);
+    printf("Highest Salary: %.2f\n", highest);
+    printf("Lowest Salary: %.2f\n", lowest);
+    printf("Employees earning 15,000 or above: %d\n", count);
+
+    return 0;
+}
+</code>
+
+<h2>Program Output</h2>
+<img src="Screenshot 2026-12-14 085852.png"
+    alt="My Photo" width="500">
+    <h2>Program Output</h2>
+<img src="Screenshot 2026-12-14 085904.png"
+    alt="My Photo" width="500">
+   
+    
+</body>
+</html>
