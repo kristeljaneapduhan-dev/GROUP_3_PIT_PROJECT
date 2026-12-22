@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marrian Mae Cipriano | IT 112</title>
+    <link rel="stylesheet" href="mar.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MY PERSONAL PROFILE</h1>
+    <p>IT 112 - Computer Programming 1</p>
+</header>
+
+<nav>
+    <a href="#profile">My Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#code">C Source Code</a>
+    <a href="#output">Program Output</a>
+    <a href="index.html">Back to Group Website</a>
+</nav>
+
+<main>
+
+    <!-- STUDENT PROFILE -->
+    <section id="profile" class="card">
+        <h2>Student Profile</h2>
+
+      <img src="5b05fb9a-c2c2-4f1c-a0f8-17a8b909cbb1 (1).jpg"
+    alt="My Photo" width="500">
+
+        <h3>Marrian Mae R. Cipriano</h3>
+
+        <p><strong>Student ID:</strong>2026306784</p>
+        <p><strong>Course:</strong> BS Information Technology</p>
+        <p><strong>Year Level:</strong> First Year</p>
+        <p><strong>Section:</strong>1B</p>
+        <p><strong>Campus:</strong> USTP Oroquieta</p>
+
+        <p class="description">
+            Hello! I am Marrian Mae R. Cipriano, a first-year
+            BS Information Technology student. This website
+            contains my student profile, assigned programming
+            problem, C source code, and actual program output
+            for IT 112.
+        </p>
+    </section>
+
+    <!-- ASSIGNED PROBLEM -->
+    <section id="problem" class="card">
+        <h2>Assigned Situation Problem</h2>
+
+        <h3>Water Consumption Analyzer</h3>
+
+        <p>
+            A water utility company records the consumption
+            of 10 households. Create a program that analyzes
+            the consumption and counts how many households
+            consumed 20 cubic meters or above.
+        </p>
+
+        <h3>Program Objectives</h3>
+
+        <ul>
+            <li>Input the consumption of 10 households.</li>
+            <li>Calculate the total consumption.</li>
+            <li>Calculate the average consumption.</li>
+            <li>Determine the highest consumption.</li>
+            <li>Determine the lowest consumption.</li>
+            <li>Count households consuming 20 cubic meters or above.</li>
+        </ul>
+    </section>
+
+    <!-- SOURCE CODE -->
+    <section id="code" class="card">
+        <h2>C Source Code</h2>
+
+        <p>
+            This program uses arrays, loops, variables,
+            conditional statements, and mathematical operations
+            to analyze household water consumption.
+        </p>
+
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    float consumption[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter water consumption of Household %d: ", i + 1);
+        scanf("%f", &amp;consumption[i]);
+
+        total = total + consumption[i];
+
+        if (consumption[i] &gt;= 20) {
+            count++;
+        }
+    }
+
+    highest = consumption[0];
+    lowest = consumption[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+        if (consumption[i] &gt; highest) {
+            highest = consumption[i];
+        }
+
+        if (consumption[i] &lt; lowest) {
+            lowest = consumption[i];
+        }
+    }
+
+    average = total / 10;
+
+    printf("\\n===== WATER CONSUMPTION REPORT =====\\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Household %d: %.2f cubic meters\\n",
+               i + 1, consumption[i]);
+    }
+
+    printf("\\nTotal Consumption: %.2f cubic meters\\n", total);
+    printf("Average Consumption: %.2f cubic meters\\n", average);
+    printf("Highest Consumption: %.2f cubic meters\\n", highest);
+    printf("Lowest Consumption: %.2f cubic meters\\n", lowest);
+    printf("Households consuming 20 or above: %d\\n", count);
+
+    return 0;
+}</code></pre>
+
+    </section>
+
+    <!-- PROGRAM OUTPUT -->
+    <section id="output" class="card">
+        <h2>Program Output</h2>
+
+        <p>
+            Below is the screenshot of my actual C program
+            execution.
+        </p>
+
+        <img src=""
+        alt="Screenshot 2026-12-22 222352.png"
+             class="output-img">
+
+        <p class="note">
+            Actual program output screenshot.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>Marrian Mae R. Cipriano</h3>
+    <p>BS Information Technology | IT 112</p>
+    <p>Individual Programming and Profile Website</p>
+    <p>USTP Oroquieta Campus</p>
+</footer>
