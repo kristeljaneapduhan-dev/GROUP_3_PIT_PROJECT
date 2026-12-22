@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Myself</title>
+    <link rel="stylesheet" href="apduhan.css">
+</head>
+<body>
+    <h1>About Myself</h1>
+    <p>Name:Kristel Jane C. Apduhan</p>
+    <p>Age: 18 years old</p>
+    <p>Student ID: 2026306811</p>
+    <p>Address: Purok 1, Dolipos Bajo Oroquieta City, Misamis Occidental</p>
+    <p>Course: Bachelor of Science in Information Technology</p>
+
+    <p>Hello viewers! Welcome to my page! My name is Kristel Jane C. Apduhan, I am 18 years old, from Purok 1, Dolipos Bajo Oroquieta City, Misamis Occidental. I am currently studying at USTP Oroquieta Campus taking Bachelor of Science in Information Technology and hoping to graduate in this school with flying colors.</p>
+
+    <img src="07497ae7-a810-4feb-a371-e9a54b6d4d19(1).jpg"
+    alt="My Photo" width="500">
+    
+    <h2>Assigned Situation Problem</h2>
+<p>An instructor records the laboratory scores of 10 students. Create a program that analyzes the scores and counts how many students obtained 75 or above.</p>
+
+<h2>C Source Code</h2>
+<code>#include <stdio.h>
+
+    int main() {
+    int scores[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    // Input scores
+    printf("Enter the laboratory scores of 10 students:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Student %d: ", i + 1);
+        scanf("%d", &scores[i]);
+
+        total = total + scores[i];
+
+        if (i == 0) {
+            highest = scores[i];
+            lowest = scores[i];
+        } else {
+            if (scores[i] > highest) {
+                highest = scores[i];
+            }
+
+            if (scores[i] < lowest) {
+                lowest = scores[i];
+            }
+        }
+
+        // Count scores of 75 or above
+        if (scores[i] >= 75) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    // Calculate average
+    average = total / 10.0;
+
+    // Display results
+    printf("\n===== LABORATORY SCORE RESULTS =====\n");
+
+    printf("\nAll Student Scores:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Student %d: %d\n", i + 1, scores[i]);
+    }
+
+    printf("\nTotal Score: %d\n", total);
+    printf("Average Score: %.2f\n", average);
+    printf("Highest Score: %d\n", highest);
+    printf("Lowest Score: %d\n", lowest);
+    printf("Number of Students who passed: %d\n", count);
+
+    return 0;
+}
+
+</code>
+    
+<h2>Program Output</h2>
+ <img src="Screenshot 2026-12-14 093420.png"
+    alt="My Photo" width="500">
+    <img src="Screenshot 2026-12-14 093437.png"
+    alt="My Photo" width="500">
+</body>
+</html>
+

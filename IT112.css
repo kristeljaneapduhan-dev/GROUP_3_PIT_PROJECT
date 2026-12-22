@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F1E7;
+    color: #4B4036;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background-color: #DCC8A8;
+    color: #4B4036;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    background-color: #FFFCF6;
+    text-align: center;
+    padding: 30px;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(75, 64, 54, 0.08);
+}
+
+h2 {
+    color: #8C6D4F;
+    margin-bottom: 15px;
+}
+
+/* MEMBERS SECTION */
+.members {
+    background-color: #FFFCF6;
+    text-align: center;
+    padding: 30px;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(75, 64, 54, 0.08);
+}
+
+/* MEMBER BUTTONS */
+.member-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #B99A75;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8C6D4F;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+footer {
+    background-color: #EADCC8;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 12px;
+    color: #4B4036;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .member-buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
