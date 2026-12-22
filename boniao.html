@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Myself</title>
+    <link rel="stylesheet" href="boniao.css">
+</head>
+<body>
+    <h1>About Myself</h1>
+    <p>Name: Daisy P. Boniao</p>
+    <p>Student ID: 2026306842</p>
+    <p>Section: BSIT - 1B</p>
+    <p>Age: 18 years old</p>
+    <p>Address: Purok 4, Apil Oroquieta City, Misamis Occidental</p>
+    <p>Course: Bachelor of Science in Information Technology</p>
+
+    <p>Hello viewers! Welcome to my page! My name is Daisy P. Boniao, I am 18 years old, from Purok 4, Apil Oroquieta City, Misamis Occidental. I am currently studying at USTP Oroquieta Campus taking Bachelor of Science in Information Technology and hoping to graduate in this school with flying colors.</p>
+
+    <img src="75a2953b-b0f6-4112-9687-cb95fcae0a1b.jpg"
+    alt="My Photo" width="500">
+    
+
+<h2>Assigned Situation Problem</h2>
+<p>A coach records the points scored by 10 players. Create a program that analyzes the points and counts how many players scored 20 or above.</p>
+
+<h2>C Source Code</h2>
+<code>#include <stdio.h>
+
+int main() {
+    int points[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+    int target = 20;
+
+    printf("ENTER THE POINTS OF 10 PLAYERS\n");
+
+    // Input 10 values
+    for (int i = 0; i < 10; i++) {
+        printf("Player %d: ", i + 1);
+        scanf("%d", &points[i]);
+
+        total = total + points[i];
+
+        if (i == 0) {
+            highest = points[i];
+            lowest = points[i];
+        } else {
+            if (points[i] > highest) {
+                highest = points[i];
+            }
+
+            if (points[i] < lowest) {
+                lowest = points[i];
+            }
+        }
+
+        // Count players who scored 20 or above
+        if (points[i] >= target) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    // Compute average
+    average = total / 10.0;
+
+    // Display results
+    printf("\n===== RESULTS =====\n");
+
+    printf("Player Points:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Player %d: %d\n", i + 1, points[i]);
+    }
+
+    printf("\nTotal Points: %d\n", total);
+    printf("Average Points: %.2f\n", average);
+    printf("Highest Points: %d\n", highest);
+    printf("Lowest Points: %d\n", lowest);
+    printf("Players who scored 20 or above: %d\n", count);
+
+    return 0;
+}
+
+</code>
+    
+<h2>Program Output</h2>
+ <img src="Screenshot 2026-12-14 084710.png"
+    alt="My Photo" width="500">
+    <img src="Screenshot 2026-12-14 084721.png"
+    alt="My Photo" width="500">
+</body>
+</html>

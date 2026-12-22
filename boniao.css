@@ -1,0 +1,145 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff1f2;
+    color: #351010;
+    padding: 30px 15px;
+    line-height: 1.7;
+}
+
+/* ===== MAIN CONTAINER STYLE ===== */
+body {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* ===== MAIN TITLE ===== */
+h1 {
+    background: linear-gradient(135deg, #800000, #4b0000);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 38px;
+    letter-spacing: 2px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(80, 0, 0, 0.2);
+}
+
+/* ===== PERSONAL INFORMATION ===== */
+p {
+    background: #ffffff;
+    padding: 15px 20px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border-left: 5px solid #800000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+    font-size: 16px;
+}
+
+/* ===== INTRODUCTION ===== */
+p:nth-of-type(7) {
+    background: #f3dada;
+    border-left: 7px solid #800000;
+    padding: 25px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    text-align: justify;
+    font-size: 17px;
+    border-radius: 12px;
+}
+
+/* ===== PROFILE AND OUTPUT IMAGES ===== */
+img {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border: 6px solid white;
+    outline: 2px solid #800000;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(80, 0, 0, 0.2);
+}
+
+/* ===== SECTION TITLES ===== */
+h2 {
+    background: #800000;
+    color: white;
+    padding: 15px 22px;
+    margin-top: 40px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    font-size: 23px;
+    border-bottom: 5px solid #4b0000;
+}
+
+/* ===== SOURCE CODE SECTION ===== */
+code {
+    display: block;
+    background: #241414;
+    color: #ffe5e5;
+    padding: 25px;
+    margin: 20px 0;
+    border: 2px solid #800000;
+    border-radius: 12px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre;
+    overflow-x: auto;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== IMAGE HOVER EFFECT ===== */
+img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(128, 0, 0, 0.25);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+        padding: 25px 10px;
+    }
+
+    h2 {
+        font-size: 19px;
+        padding: 12px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 13px;
+    }
+
+    p:nth-of-type(7) {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    code {
+        font-size: 12px;
+        padding: 15px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
